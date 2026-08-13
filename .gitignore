@@ -1,0 +1,31 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/settings.json
+
+# Dependencias y compilados
+node_modules/
+dist/
+
+# Temporales
+*.log
+*.tmp
+Escriba también un README.md mínimo. Este archivo es la carta de presentación del repositorio y hace parte de la evaluación del producto final:
+README.md
+# Corralito Tours
+
+Sitio web de la agencia de experiencias turísticas Corralito Tours.
+Proyecto de aula del RAP "Crear componentes front-end del software
+de acuerdo con el diseño".
+
+## Estructura
+- `index.html`: página de inicio
+- `pages/`: páginas internas
+- `assets/`: hojas de estilo, scripts e imágenes
+- `docs/`: bitácora y documentación
+
+## Autor
+Nombre Apellido - Ficha 3230489 - SENA CCS Regional Bolíva
